@@ -9,6 +9,8 @@ on:
 permissions:
   actions: read
   contents: read
+env:
+  NX_CLOUD_ENABLE_METRICS_COLLECTION: 'true'
 
 jobs:
   main:
